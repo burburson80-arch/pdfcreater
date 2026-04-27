@@ -1,0 +1,44 @@
+[
+  {
+    "invoice_id": "INV-2026-001",
+    "invoice_date": "2026-04-20",
+    "company_name": "ООО Ромашка",
+    "company_address": "г. Москва, ул. Ленина, 10",
+    "client_name": "Иван Петров",
+    "client_email": "ivan.petrov@example.com",
+    "description": "Разработка лендинга",
+    "amount": "35000",
+    "currency": "RUB",
+    "due_date": "2026-05-05",
+    "payment_method": "Банковский перевод",
+    "notes": "Спасибо за сотрудничество!"
+  },
+  {
+    "invoice_id": "INV-2026-002",
+    "invoice_date": "2026-04-22",
+    "company_name": "ООО Ромашка",
+    "company_address": "г. Москва, ул. Ленина, 10",
+    "client_name": "Мария Сидорова",
+    "client_email": "maria.sidorova@example.com",
+    "description": "Техническая поддержка сайта (апрель)",
+    "amount": "15000",
+    "currency": "RUB",
+    "due_date": "2026-05-07",
+    "payment_method": "СБП",
+    "notes": "Оплата до указанной даты."
+  },
+  {
+    "invoice_id": "INV-2026-003",
+    "invoice_date": "2026-04-25",
+    "company_name": "ООО Ромашка",
+    "company_address": "г. Москва, ул. Ленина, 10",
+    "client_name": "Алексей Смирнов",
+    "client_email": "alexey.smirnov@example.com",
+    "description": "Дизайн баннеров для рекламной кампании",
+    "amount": "22000",
+    "currency": "RUB",
+    "due_date": "2026-05-10",
+    "payment_method": "Банковская карта",
+    "notes": "Включена одна итерация правок."
+  }
+]
